@@ -1,1 +1,0 @@
-# BMG Database Interactive Agent
